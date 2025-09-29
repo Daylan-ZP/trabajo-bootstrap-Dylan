@@ -1,0 +1,118 @@
+/*Body Index*/
+#B1 {
+background: #a1d3ff;
+background: linear-gradient(178deg, rgba(161, 211, 255, 1) 0%, rgba(163, 255, 224, 1) 50%, rgba(255, 255, 168, 1) 100%);
+margin: 5%;
+padding: 5%;
+}
+
+/*Menú de navegación*/
+.navbar .nav-link {
+  color: white; 
+  font-weight: bold;       
+  text-transform: uppercase;
+}
+
+.navbar .nav-link:hover {
+  color: #ffcc00; 
+}
+
+h1 {    
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;       
+}
+
+/*Párrafos Index*/
+.P1 {
+    color: rgb(179, 14, 14);
+    font-size: 18px;    
+}
+
+/*Títulos de la página de IA de Textos*/
+.titulos {
+    color: white;    
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#Prin {
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(21, 196, 59);    
+}
+
+/*Body IA de Textos*/
+#B2 {
+    background: #061047;
+background: linear-gradient(161deg, rgba(6, 16, 71, 1) 0%, rgba(247, 40, 157, 1) 60%, rgba(158, 5, 35, 1) 100%);
+margin: 5%;
+padding: 5%;
+}
+
+/*Párrafos de la página de IA de Textos*/
+.P2 {
+    text-align: justify;
+    color: rgb(230, 255, 5);
+    font-size: 18px;
+}
+
+/*Body IA de Imágenes*/
+#B3 {
+    background: #ff7575;
+background: linear-gradient(147deg, rgba(255, 117, 117, 1) 0%, rgba(151, 250, 115, 1) 50%, rgba(255, 197, 71, 1) 100%);
+margin: 5%;
+padding: 5%;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+p {
+    text-align: justify;
+    font-size: 18px;
+}
+
+/*Body IA de Videos*/
+#B4 {
+    background: #b7db25;
+background: linear-gradient(211deg, rgb(204, 247, 36) 0%, rgb(255, 84, 84) 35%, rgb(55, 248, 219) 100%);
+margin: 5%;
+padding: 5%;
+}
+
+/*Párrafos de la página de IA de Videos*/
+.P3 {
+    text-align: justify;
+    font-size: 18px;
+    color: rgb(184, 9, 172);
+}
+
+.mi-boton {
+    background-color: rgb(179, 14, 14) !important;  
+    border-color: rgb(179, 14, 14) !important;     
+    color: white !important;            
+}
+
+.mi-boton2 {
+    background-color: rgb(230, 255, 5) !important; 
+    border-color: rgb(230, 255, 5) !important;     
+    color: black !important;            
+}
+
+.mi-boton3 {
+    background-color: rgb(0, 0, 0) !important; 
+    border-color: rgb(0, 0, 0) !important;     
+    color: rgb(255, 255, 255) !important;            
+}
+
+.mi-boton4 {
+    background-color:  rgb(184, 9, 172) !important; 
+    border-color:  rgb(184, 9, 172) !important;     
+    color: rgb(255, 255, 255) !important;            
+}
